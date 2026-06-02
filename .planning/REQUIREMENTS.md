@@ -61,33 +61,31 @@
 
 ## Traceability
 
-*(Preenchido pelo roadmapper)*
-
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| TCP-01 | — | Pending |
-| TCP-02 | — | Pending |
-| TCP-03 | — | Pending |
-| TCP-04 | — | Pending |
-| POOL-01 | — | Pending |
-| POOL-02 | — | Pending |
-| POOL-03 | — | Pending |
-| ROUTE-01 | — | Pending |
-| ROUTE-02 | — | Pending |
-| ROUTE-03 | — | Pending |
-| PLUGIN-01 | — | Pending |
-| PLUGIN-02 | — | Pending |
-| PLUGIN-03 | — | Pending |
-| RESP-01 | — | Pending |
-| RESP-02 | — | Pending |
-| RESP-03 | — | Pending |
-| RESP-04 | — | Pending |
+| TCP-01 | Phase 1 | Pending |
+| TCP-02 | Phase 2 | Pending |
+| TCP-03 | Phase 2 | Pending |
+| TCP-04 | Phase 2 | Pending |
+| POOL-01 | Phase 4 | Pending |
+| POOL-02 | Phase 4 | Pending |
+| POOL-03 | Phase 4 | Pending |
+| ROUTE-01 | Phase 2 | Pending |
+| ROUTE-02 | Phase 2 | Pending |
+| ROUTE-03 | Phase 2 | Pending |
+| PLUGIN-01 | Phase 3 | Pending |
+| PLUGIN-02 | Phase 3 | Pending |
+| PLUGIN-03 | Phase 3 | Pending |
+| RESP-01 | Phase 2 | Pending |
+| RESP-02 | Phase 2 | Pending |
+| RESP-03 | Phase 2 | Pending |
+| RESP-04 | Phase 2 | Pending |
 
 **Coverage:**
 - v1 requirements: 17 total
-- Mapped to phases: 0
-- Unmapped: 17 ⚠️ (aguardando roadmap)
+- Mapped to phases: 17
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-06-02*
-*Last updated: 2026-06-02 after initial definition*
+*Last updated: 2026-06-02 after roadmap creation*
